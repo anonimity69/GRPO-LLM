@@ -1,0 +1,10 @@
+# Deep Learning Framework
+torch>=2.2.0
+
+# Hugging Face Core Ecosystem
+transformers>=4.48.0
+datasets>=2.18.0
+accelerate>=0.28.0
+
+# Reinforcement Learning Library
+trl>=0.14.0

@@ -1,0 +1,8 @@
+- `[x]` Upgrade raw data processing to pull from the 500-question HuggingFace `gsm8k` library.
+- `[x]` Isolate formatting reward models vs accuracy reward models to ensure continuous gradient distribution.
+- `[x]` Debug `MPS` Memory bottlenecks at 256-sequence limitations.
+- `[x]` Cut token caps to 128 tokens resulting in exponential GPU memory reduction via O(N^2) Attention shrinkage.
+- `[x]` Combat `multinomial` sampling logic `div-by-zero` exceptions caused by flat `-0.5` scoring standard deviations `(std=0)`.
+- `[x]` Trace root-cause of generation crashes (`inf/nan`) to gradient overflow failures on `torch.float16`.
+- `[x]` Safely migrate tensors strictly to `torch.bfloat16`, preserving massive FP32 gradients while remaining tightly memory-quantized.
+- `[x]` Finalize Model Architecture directly to `HuggingFaceTB/SmolLM2-360M-Instruct` for maximum MPS logic-native compatibility and 360M parameter logic scaling.

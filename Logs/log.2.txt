@@ -1,0 +1,120 @@
+
+============================================================
+Test Case 1/15: Sarah has 8 apples. She gives 3 to her friend. How many apples does Sarah have now?
+============================================================
+
+--- Model Response ---
+Sarah gives 3 apples to her friend. She gives 3 apples to her friend again. 3 + 3 = 6.
+<answer>
+
+============================================================
+Test Case 2/15: Tom has 5 marbles and finds 7 more. How many marbles does Tom have?
+============================================================
+
+--- Model Response ---
+Tom starts with 5 marbles. He finds 7. 5 + 7 = 11.
+<answer>
+
+============================================================
+Test Case 3/15: A jar has 12 cookies. If you eat 4, how many are left?
+============================================================
+
+--- Model Response ---
+The jar starts with 12 cookies. We eat 4. 12 + 4 = 16.
+<answer>
+
+============================================================
+Test Case 4/15: A pencil costs $2 and a notebook costs $5. How much do they cost together?
+============================================================
+
+--- Model Response ---
+The pencil costs $2. The notebook costs $5. We add the costs together. 2 + 5 = 7.
+<answer>
+
+============================================================
+Test Case 5/15: You have $20 and buy a toy for $13. How much change do you get?
+============================================================
+
+--- Model Response ---
+The toy is $13. We buy $13. 13 - $13 = $12.
+<answer>
+
+============================================================
+Test Case 6/15: There are 4 bags with 3 oranges in each bag. How many oranges are there in total?
+============================================================
+
+--- Model Response ---
+There are 4 bags with 3 oranges in each bag. We remove 3 oranges from each bag. 3 + 3 = 6.
+<answer>
+
+============================================================
+Test Case 7/15: A classroom has 5 rows of desks with 6 desks in each row. How many desks are there?
+============================================================
+
+--- Model Response ---
+The classroom has 5 rows of desks. We remove 6. 5 - 6 = 4.
+<answer>
+
+============================================================
+Test Case 8/15: Lisa has 10 stickers. She buys 5 more and then gives away 3. How many stickers does she have?
+============================================================
+
+--- Model Response ---
+The stickers are given away. 10 + 5 = 11. 11 - 5 = 3. 3 + 3 = 6.
+<answer>
+
+============================================================
+Test Case 9/15: Mike earns $8 per hour. He works for 3 hours. How much does he earn?
+============================================================
+
+--- Model Response ---
+Mike works for 3 hours. He earns $8 per hour. He works for 3 hours. 3 * 3 = 9.
+<answer>
+
+============================================================
+Test Case 10/15: A farm has 7 cows and 5 chickens. How many legs do all the animals have in total?
+============================================================
+
+--- Model Response ---
+The farm has 7 cows and 5 chickens. We remove 5. 7 - 5 = 4. 4 - 4 = 2.
+<answer>
+
+============================================================
+Test Case 11/15: You have 15 candies and want to share them equally among 3 friends. How many does each friend get?
+============================================================
+
+--- Model Response ---
+The friends have 15 candies. We divide the number of candies by 3 to get the number of friends. 15 / 3 = 5.
+<answer>
+
+============================================================
+Test Case 12/15: A pizza has 8 slices. If 2 people share it equally, how many slices does each person get?
+============================================================
+
+--- Model Response ---
+The pizza starts with 8 slices. We share it equally. 2 people share it equally. 2 people get 2 slices.
+<answer>
+
+============================================================
+Test Case 13/15: A train travels 60 miles in 1 hour. How far does it go in 3 hours?
+============================================================
+
+--- Model Response ---
+The train travels 60 miles in 1 hour. We divide 60 by 1 hour to get 1/60 of an hour. 1/60 of an hour = 0.06 miles.
+<answer>
+
+============================================================
+Test Case 14/15: Ben is 12 years old. His sister is half his age. How old is his sister?
+============================================================
+
+--- Model Response ---
+Ben is 12 years old. His sister is half his age. 12 - 2 = 8.
+<answer>
+
+============================================================
+Test Case 15/15: A store sells shirts for $10 each. If you buy 3 shirts, how much do you pay?
+============================================================
+
+--- Model Response ---
+The store sells shirts for $10 each. We buy 3 shirts. 10 + 3 = 14.
+<answer>

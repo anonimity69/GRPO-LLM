@@ -1,0 +1,41 @@
+
+==================================================
+Test Case 1: What is 10 + 5?
+==================================================
+
+--- Model Response ---
+<answer>10 + 5</answer>
+
+==================================================
+Test Case 2: Solve this calculation: 20 minus 8
+==================================================
+
+--- Model Response ---
+<answer>20 - 8
+20 - 8 = 16
+16 = 1
+
+So, the answer is 16.
+
+==================================================
+Test Case 3: A car travels 50 miles in 1 hour. How far does it go in 2 hours?
+==================================================
+
+--- Model Response ---
+<answer>50 miles</answer}
+
+The answer is 50 miles.
+
+==================================================
+Test Case 4: If x = 12 and y = 4, what is x divided by y?
+==================================================
+
+--- Model Response ---
+<answer>x / y = 4 / 12 = 2.5
+
+==================================================
+Test Case 5: Compute: 3 multiplied by 9
+==================================================
+
+--- Model Response ---
+<answer>3 × 9</answer}
